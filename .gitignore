@@ -5,3 +5,7 @@
 *.fits
 *.png
 *.log
+
+venv
+.venv
+__pycache__
