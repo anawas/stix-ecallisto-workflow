@@ -1,0 +1,7 @@
+# Ignore IDE specific stuff
+.vscode
+
+# Don't track output data
+*.fits
+*.png
+*.log
